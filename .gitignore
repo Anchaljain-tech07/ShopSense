@@ -1,0 +1,22 @@
+# Java / Maven
+backend/target/
+*.class
+*.log
+# Runtime database
+backend/data/
+*.mv.db
+*.trace.db
+# IDE
+.idea/
+.vscode/
+*.iml
+# Node (if tooling is added later)
+node_modules/
+dist/
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+application-local.properties
+.DS_Store
+Thumbs.db
